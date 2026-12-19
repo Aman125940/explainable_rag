@@ -1,0 +1,15 @@
+streamlit
+torch
+transformers>=4.41,<5.0
+huggingface-hub>=0.34.0,<1.0
+accelerate
+bitsandbytes   # GPU 4-bit loading (optional on CPU-only machines)
+sentence-transformers
+langchain
+langchain-community
+langchain-chroma
+langchain-huggingface
+langchain-text-splitters
+chromadb
+pypdf
+numpy
